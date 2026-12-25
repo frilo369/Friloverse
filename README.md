@@ -2,6 +2,8 @@
 
 A Windows 11 desktop hub that opens like the Start menu. Capture an idea, turn it into a checklist, and mix a background soundscape without leaving the hub.
 
+A stopwatch keeps track of the fastest lap and the average split. Copy the laps into a note to keep them alongside a checklist.
+
 ![Notes with tags, notebooks and a formatting toolbar](gallery/workspace-1.png)
 
 | Tasks and reminders | Layered ambience and sleep timer |
